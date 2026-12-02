@@ -120,4 +120,4 @@ to read**. So the tool now says "give the count first, show only what needs the 
 
 </details>
 
-Built by [Muhammad Rao](https://github.com/muhammadrao1988) with Claude Code. MIT licence.
+Built by [Muhammad Rao](https://github.com/muhammadrao1988) and [Syed Hammad Ali](https://github.com/Syedhammadali128) with Claude Code. MIT licence.
